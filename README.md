@@ -11,7 +11,7 @@ A modern, zero-config, auto-adaptive Flutter UI component and design system pack
 
 | Default Light | Default Dark | Components |
 | :---: | :---: | :---: |
-| <img src="https://raw.githubusercontent.com/CodersCircle/SquareCircle/main/screenshots/light_cards.png" width="240" alt="Default Light Cards" /> | <img src="https://raw.githubusercontent.com/CodersCircle/SquareCircle/main/screenshots/dark_cards.png" width="240" alt="Default Dark Cards" /> | <img src="https://raw.githubusercontent.com/CodersCircle/SquareCircle/main/screenshots/components.png" width="240" alt="Square Circle Components" /> |
+| <img src="https://raw.githubusercontent.com/CodersCircle/SquareCircle/main/screenshots/light_cards.png?v=2" width="240" alt="Default Light Cards" /> | <img src="https://raw.githubusercontent.com/CodersCircle/SquareCircle/main/screenshots/dark_cards.png?v=2" width="240" alt="Default Dark Cards" /> | <img src="https://raw.githubusercontent.com/CodersCircle/SquareCircle/main/screenshots/components.png?v=2" width="240" alt="Square Circle Components" /> |
 
 ## Features
 - **Zero-Config Theming**: Defaults to **Default Light** (and automatically adapts to **Default Dark**) with zero setup.
