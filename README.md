@@ -2,23 +2,29 @@
 
 A modern, zero-config, auto-adaptive Flutter UI component and design system package built around **continuous-corner squircle geometry** (`RoundedSuperellipseBorder`), **Deflat Light & Dark** themes, **soft customizable shadows**, and **HugeIcons** with name-based lookup.
 
+## Preview
+
+| Deflat Light | Deflat Dark | Components |
+| :---: | :---: | :---: |
+| <img src="https://raw.githubusercontent.com/CodersCircle/SquareCircle/main/screenshots/light_cards.png" width="240" alt="Deflat Light Cards" /> | <img src="https://raw.githubusercontent.com/CodersCircle/SquareCircle/main/screenshots/dark_cards.png" width="240" alt="Deflat Dark Cards" /> | <img src="https://raw.githubusercontent.com/CodersCircle/SquareCircle/main/screenshots/components.png" width="240" alt="Square Circle Components" /> |
+
 ## Features
 - **Zero-Config Theming**: Defaults to **Deflat Light** (and automatically adapts to **Deflat Dark**) with zero setup.
 - **Signature Squircle Geometry**: Native `RoundedSuperellipseBorder` with concentric inner media radius calculation.
 - **Soft, Customizable Shadows**: Built-in elevation presets (`none`, `subtle`, `soft`, `floating`) plus full `List<BoxShadow>` overrides.
 - **HugeIcons Integration**: Use `ScIcon(icon: HugeIcons.strokeRoundedHome01)` or `ScIcon(name: 'home', size: 20)` via the extensible `ScIconRegistry`.
-- **Auto-Adaptive Layout Engine**: `ScBreakpoints`, `ScAdaptiveBuilder`, `ScAdaptiveMasonryGrid`, and `ScPageContainer` adapt seamlessly across compact phones, large phones, tablets, and desktops with zero overflow.
-- **Core Components**: `ScCard`, `ScButton`, `ScCircleIconButton`, `ScInput`, `ScBadge`, `ScFloatingNavBar`, `ScDialog`.
+- **Auto-Adaptive Layout Engine**: `ScBreakpoints`, `ScAdaptiveBuilder`, `ScAdaptiveLayout`, `ScAdaptiveMasonryGrid`, `ScPageContainer`, and `ScPlatformView` adapt seamlessly across phones, tablets, and desktops with zero overflow.
+- **Complete Component Suite**: `ScCard`, `ScButton`, `ScCircleIconButton`, `ScInput`, `ScForm`, `ScBadge`, `ScAvatar`, `ScImage`, `ScFloatingNavBar`, `ScDialog`, `showScBottomSheet`, `ScTooltip`, `ScToast`, `ScStateView`, `ScSkeleton`, `ScGlass`, `ScMotion`, `ScSliver`, `ScDataTable`, `ScDashboard`.
 
 ## Quick Start
 
 ```yaml
 dependencies:
-  squarecircle: ^0.1.0
+  squarecircle: ^0.1.1
 ```
 
 ```dart
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:squarecircle/squarecircle.dart';
 
 class NotesScreen extends StatelessWidget {
@@ -65,4 +71,4 @@ ScTheme(
 );
 ```
 
-See the [`example/`](example/) app for a complete interactive showcase.
+See the [`example/`](example/) Playground app and [`admin_panel/`](admin_panel/) showcase for complete interactive demos.
