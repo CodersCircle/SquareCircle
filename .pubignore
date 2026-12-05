@@ -1,0 +1,10 @@
+.dart_tool/
+.idea/
+.git/
+build/
+*.iml
+example/build/
+example/.dart_tool/
+example/.idea/
+admin_panel/
+PROJECT_PROGRESS.txt
