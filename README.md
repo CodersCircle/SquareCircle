@@ -1,15 +1,15 @@
 # Square Circle UI
 
-A modern, zero-config, auto-adaptive Flutter UI component and design system package built around **continuous-corner squircle geometry** (`RoundedSuperellipseBorder`), **Deflat Light & Dark** themes, **soft customizable shadows**, and **HugeIcons** with name-based lookup.
+A modern, zero-config, auto-adaptive Flutter UI component and design system package built around **continuous-corner squircle geometry** (`RoundedSuperellipseBorder`), **Default Light & Dark** themes, **soft customizable shadows**, and **HugeIcons** with name-based lookup.
 
 ## Preview
 
-| Deflat Light | Deflat Dark | Components |
+| Default Light | Default Dark | Components |
 | :---: | :---: | :---: |
-| <img src="https://raw.githubusercontent.com/CodersCircle/SquareCircle/main/screenshots/light_cards.png" width="240" alt="Deflat Light Cards" /> | <img src="https://raw.githubusercontent.com/CodersCircle/SquareCircle/main/screenshots/dark_cards.png" width="240" alt="Deflat Dark Cards" /> | <img src="https://raw.githubusercontent.com/CodersCircle/SquareCircle/main/screenshots/components.png" width="240" alt="Square Circle Components" /> |
+| <img src="https://raw.githubusercontent.com/CodersCircle/SquareCircle/main/screenshots/light_cards.png" width="240" alt="Default Light Cards" /> | <img src="https://raw.githubusercontent.com/CodersCircle/SquareCircle/main/screenshots/dark_cards.png" width="240" alt="Default Dark Cards" /> | <img src="https://raw.githubusercontent.com/CodersCircle/SquareCircle/main/screenshots/components.png" width="240" alt="Square Circle Components" /> |
 
 ## Features
-- **Zero-Config Theming**: Defaults to **Deflat Light** (and automatically adapts to **Deflat Dark**) with zero setup.
+- **Zero-Config Theming**: Defaults to **Default Light** (and automatically adapts to **Default Dark**) with zero setup.
 - **Signature Squircle Geometry**: Native `RoundedSuperellipseBorder` with concentric inner media radius calculation.
 - **Soft, Customizable Shadows**: Built-in elevation presets (`none`, `subtle`, `soft`, `floating`) plus full `List<BoxShadow>` overrides.
 - **HugeIcons Integration**: Use `ScIcon(icon: HugeIcons.strokeRoundedHome01)` or `ScIcon(name: 'home', size: 20)` via the extensible `ScIconRegistry`.

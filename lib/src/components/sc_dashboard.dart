@@ -21,6 +21,7 @@ class ScDashboard extends StatelessWidget {
     required this.body,
     this.brand,
     this.actions = const [],
+    this.bottomNavigationBar,
     this.sidebarWidth = 250,
   });
 
@@ -31,6 +32,7 @@ class ScDashboard extends StatelessWidget {
   final Widget body;
   final Widget? brand;
   final List<Widget> actions;
+  final Widget? bottomNavigationBar;
   final double sidebarWidth;
 
   @override
@@ -81,6 +83,7 @@ class ScDashboard extends StatelessWidget {
             backgroundColor: theme.colors.surface,
             child: SafeArea(child: sidebar),
           ),
+          bottomNavigationBar: bottomNavigationBar,
           body: SafeArea(
             child: Column(
               children: [

@@ -1,6 +1,6 @@
 import 'package:flutter/widgets.dart';
 
-/// Color tokens for Square Circle UI's **Deflat Light** and **Deflat Dark**
+/// Color tokens for Square Circle UI's **Default Light** and **Default Dark**
 /// themes.
 @immutable
 final class ScColors {
@@ -25,7 +25,7 @@ final class ScColors {
     required this.error,
   });
 
-  /// Deflat Light palette (default).
+  /// Default Light palette (default).
   static const ScColors light = ScColors(
     brightness: Brightness.light,
     background: Color(0xFFF5F6F8),
@@ -47,7 +47,7 @@ final class ScColors {
     error: Color(0xFFEF4444),
   );
 
-  /// Deflat Dark palette.
+  /// Default Dark palette.
   static const ScColors dark = ScColors(
     brightness: Brightness.dark,
     background: Color(0xFF0F1115),

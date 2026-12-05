@@ -7,8 +7,8 @@ import '../foundation/sc_typography.dart';
 
 /// Complete theme configuration for Square Circle UI.
 ///
-/// Defaults to **Deflat Light** (`ScThemeData.light()`), with a built-in
-/// **Deflat Dark** (`ScThemeData.dark()`) counterpart.
+/// Defaults to **Default Light** (`ScThemeData.light()`), with a built-in
+/// **Default Dark** (`ScThemeData.dark()`) counterpart.
 @immutable
 final class ScThemeData {
   const ScThemeData({
@@ -22,7 +22,7 @@ final class ScThemeData {
     this.customCardShadows,
   });
 
-  /// Deflat Light theme (default).
+  /// Default Light theme (default).
   factory ScThemeData.light({
     ScColors? colors,
     String? fontFamily,
@@ -46,7 +46,7 @@ final class ScThemeData {
     );
   }
 
-  /// Deflat Dark theme.
+  /// Default Dark theme.
   factory ScThemeData.dark({
     ScColors? colors,
     String? fontFamily,

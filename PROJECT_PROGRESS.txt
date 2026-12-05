@@ -5,7 +5,7 @@ Branch: main (Pushed - Commit: "First Commit MJ")
 SDK: Flutter 3.50.1 / Dart 3.14.0 | Packages: hugeicons ^4.4.0, material_ui ^1.1.0
 
 1. FOUNDATION & DESIGN SYSTEM (DONE)
-- Deflat Light (default) & Deflat Dark color palettes (sc_colors.dart)
+- Default Light (default) & Default Dark color palettes (sc_colors.dart)
 - Native Squircle & Circle geometry using RoundedSuperellipseBorder (sc_geometry.dart)
 - Soft customizable shadow presets: none, subtle, soft, floating (sc_shadows.dart)
 - 4pt spacing scale, concentric inner radii & typography tokens (sc_spacing.dart, sc_typography.dart)

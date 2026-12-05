@@ -390,7 +390,7 @@ class _SettingsView extends StatelessWidget {
         title: 'Workspace Settings',
         body: 'Customize theme appearance and workspace defaults.',
         child: ScButton(
-          label: isDark ? 'Switch to Deflat Light' : 'Switch to Deflat Dark',
+          label: isDark ? 'Switch to Default Light' : 'Switch to Default Dark',
           leading: ScIcon(name: isDark ? 'sun' : 'moon', size: 16),
           onPressed: onToggleTheme,
         ),

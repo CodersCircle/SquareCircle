@@ -1,5 +1,5 @@
 /// **Square Circle UI** — A modern, zero-config, auto-adaptive Flutter design
-/// system built around continuous-corner squircle geometry, Deflat Light/Dark
+/// system built around continuous-corner squircle geometry, Default Light/Dark
 /// themes, soft customizable shadows, and HugeIcons.
 library;
 

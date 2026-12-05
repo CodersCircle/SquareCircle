@@ -4,7 +4,7 @@ import 'package:squarecircle/squarecircle.dart';
 
 void main() {
   group('ScTheme zero-config & switching', () {
-    testWidgets('defaults to Deflat Light with zero configuration', (
+    testWidgets('defaults to Default Light with zero configuration', (
       tester,
     ) async {
       late ScThemeData resolved;
@@ -24,7 +24,7 @@ void main() {
       expect(find.text('Zero Config'), findsOneWidget);
     });
 
-    testWidgets('switches to Deflat Dark when wrapped in ScTheme.dark', (
+    testWidgets('switches to Default Dark when wrapped in ScTheme.dark', (
       tester,
     ) async {
       late ScThemeData resolved;

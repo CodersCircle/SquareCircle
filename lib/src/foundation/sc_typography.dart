@@ -5,7 +5,7 @@ import 'sc_colors.dart';
 /// Typography tokens for Square Circle UI.
 ///
 /// Designed for tight-tracked bold card titles, legible muted body copy, and
-/// crisp metadata labels matching the Deflat visual language.
+/// crisp metadata labels matching the Default visual language.
 @immutable
 final class ScTypography {
   const ScTypography({

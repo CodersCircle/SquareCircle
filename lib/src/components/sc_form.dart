@@ -85,7 +85,7 @@ class ScForm extends StatelessWidget {
   }
 }
 
-/// Validated form field styled in Square Circle's Deflat squircle language.
+/// Validated form field styled in Square Circle's Default squircle language.
 class ScFormField extends StatelessWidget {
   const ScFormField({
     super.key,

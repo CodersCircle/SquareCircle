@@ -90,6 +90,29 @@ class _SquareCircleShowcaseAppState extends State<SquareCircleShowcaseApp> {
             items: _sections,
             currentIndex: _section,
             onSelect: (i) => setState(() => _section = i),
+            bottomNavigationBar: ScFloatingNavBar(
+              currentIndex: switch (_section) {
+                0 => 0,
+                1 => 1,
+                2 => 2,
+                4 => 3,
+                _ => 0,
+              },
+              onTap: (navIdx) => setState(() {
+                _section = switch (navIdx) {
+                  0 => 0,
+                  1 => 1,
+                  2 => 2,
+                  _ => 4,
+                };
+              }),
+              items: const [
+                ScNavItem(label: 'Cards', icon: ScIcon(name: 'home')),
+                ScNavItem(label: 'Controls', icon: ScIcon(name: 'edit')),
+                ScNavItem(label: 'States', icon: ScIcon(name: 'clock')),
+                ScNavItem(label: 'Icons', icon: ScIcon(name: 'star')),
+              ],
+            ),
             actions: [
               ScCircleIconButton(
                 tooltip: 'Toggle Light / Dark',
@@ -266,41 +289,48 @@ class _PlaygroundBody extends StatelessWidget {
   Widget _buildPreview(BuildContext context) {
     final theme = ScTheme.of(context);
     return switch (section) {
-      0 => ScAdaptiveMasonryGrid(
-          staggerOffset: 24,
+      0 => Column(
+          crossAxisAlignment: CrossAxisAlignment.stretch,
           children: [
-            ScMotion(
-              child: ScCard(
-                meta: 'Monday',
-                metaIcon: ScIcon(
-                  name: 'pin',
-                  size: 13,
-                  color: theme.colors.textMuted,
-                ),
-                title: 'Healthy 30 Minute Recipes',
-                body:
-                    'Prepare a variety of healthy and satisfying meals in under 30 minutes.',
-                onTap: () {},
-              ),
+            const _FeaturedBannerCard(
+              title: 'Square Circle UI',
+              subtitle:
+                  'Continuous-corner squircle cards with rich gradients & soft elevation.',
+              ctaLabel: 'Explore Now',
             ),
-            ScMotion(
-              delay: const Duration(milliseconds: 60),
-              child: ScCard(
-                meta: '9:41 AM',
-                title: 'Mexico City Largest Park',
-                media: Container(
-                  height: 110,
-                  decoration: const BoxDecoration(
-                    gradient: LinearGradient(
-                      colors: [Color(0xFF93C5FD), Color(0xFFFDE68A)],
+            const SizedBox(height: ScSpacing.md),
+            ScAdaptiveMasonryGrid(
+              staggerOffset: 24,
+              children: [
+                ScMotion(
+                  child: ScCard(
+                    meta: 'Monday',
+                    metaIcon: ScIcon(
+                      name: 'pin',
+                      size: 13,
+                      color: theme.colors.textMuted,
                     ),
-                  ),
-                  child: const Center(
-                    child: ScIcon(name: 'image', size: 28, color: Colors.white),
+                    title: 'Healthy 30 Minute Recipes',
+                    body:
+                        'Prepare a variety of healthy and satisfying meals in under 30 minutes.',
+                    onTap: () {},
                   ),
                 ),
-                onTap: () {},
-              ),
+                ScMotion(
+                  delay: const Duration(milliseconds: 60),
+                  child: ScCard(
+                    meta: '9:41 AM',
+                    title: 'Mexico City Largest Park',
+                    media: Image.asset(
+                      'assets/images/mexico_park.jpg',
+                      height: 120,
+                      width: double.infinity,
+                      fit: BoxFit.cover,
+                    ),
+                    onTap: () {},
+                  ),
+                ),
+              ],
             ),
           ],
         ),
@@ -469,5 +499,125 @@ class _PlaygroundBody extends StatelessWidget {
           ],
         ),
     };
+  }
+}
+
+class SutikaColors {
+  static const Color magentaBloom = Color(0xFFD92B68);
+
+  static ShapeBorder squircle(double radius) =>
+      ScGeometry.squircle(radius: radius);
+}
+
+class _BannerData {
+  const _BannerData({
+    required this.title,
+    required this.subtitle,
+    required this.ctaLabel,
+    this.imageUrl,
+  });
+
+  final String title;
+  final String subtitle;
+  final String ctaLabel;
+  final String? imageUrl;
+}
+
+class _FeaturedBannerCard extends StatelessWidget {
+  const _FeaturedBannerCard({
+    required this.title,
+    required this.subtitle,
+    required this.ctaLabel,
+    this.imageUrl,
+  });
+
+  final String title;
+  final String subtitle;
+  final String ctaLabel;
+  final String? imageUrl;
+
+  @override
+  Widget build(BuildContext context) {
+    final banner = _BannerData(
+      title: title,
+      subtitle: subtitle,
+      ctaLabel: ctaLabel,
+      imageUrl: imageUrl,
+    );
+    return Container(
+      decoration: ShapeDecoration(
+        gradient: const LinearGradient(
+          colors: [Color(0xFFD92B68), Color(0xFF9F1239)],
+          begin: Alignment.topLeft,
+          end: Alignment.bottomRight,
+        ),
+        shape: SutikaColors.squircle(48),
+        shadows: [
+          BoxShadow(
+            color: SutikaColors.magentaBloom.withValues(alpha: 0.22),
+            blurRadius: 16,
+            offset: const Offset(0, 8),
+          ),
+        ],
+      ),
+      clipBehavior: Clip.antiAlias,
+      child: Stack(
+        children: [
+          if (banner.imageUrl != null)
+            Positioned.fill(
+              child: Image.network(
+                banner.imageUrl!,
+                fit: BoxFit.cover,
+                color: Colors.black.withValues(alpha: 0.28),
+                colorBlendMode: BlendMode.darken,
+                errorBuilder: (_, _, _) => const SizedBox.shrink(),
+              ),
+            ),
+          Padding(
+            padding: const EdgeInsets.all(18),
+            child: Column(
+              crossAxisAlignment: CrossAxisAlignment.start,
+              children: [
+                Text(
+                  banner.title,
+                  style: const TextStyle(
+                    fontSize: 18,
+                    fontWeight: FontWeight.w800,
+                    color: Colors.white,
+                  ),
+                ),
+                const SizedBox(height: 4),
+                Text(
+                  banner.subtitle,
+                  style: TextStyle(
+                    fontSize: 12.5,
+                    color: Colors.white.withValues(alpha: 0.92),
+                  ),
+                ),
+                const SizedBox(height: 12),
+                Container(
+                  padding: const EdgeInsets.symmetric(
+                    horizontal: 14,
+                    vertical: 7,
+                  ),
+                  decoration: ShapeDecoration(
+                    color: Colors.white,
+                    shape: SutikaColors.squircle(26),
+                  ),
+                  child: Text(
+                    banner.ctaLabel,
+                    style: const TextStyle(
+                      fontSize: 12,
+                      fontWeight: FontWeight.w800,
+                      color: SutikaColors.magentaBloom,
+                    ),
+                  ),
+                ),
+              ],
+            ),
+          ),
+        ],
+      ),
+    );
   }
 }

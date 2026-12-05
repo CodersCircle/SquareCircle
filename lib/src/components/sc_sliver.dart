@@ -4,7 +4,7 @@ import '../foundation/sc_spacing.dart';
 import '../responsive/sc_breakpoints.dart';
 import '../theme/sc_theme.dart';
 
-/// Advanced scrollable layout with a pinned/floating Deflat sliver header,
+/// Advanced scrollable layout with a pinned/floating Default sliver header,
 /// adaptive horizontal padding, and max-width centering.
 class ScSliver extends StatelessWidget {
   /// Creates a Square Circle sliver scroll layout.

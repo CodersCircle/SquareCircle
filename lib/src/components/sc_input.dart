@@ -5,7 +5,7 @@ import '../foundation/sc_shadows.dart';
 import '../foundation/sc_spacing.dart';
 import '../theme/sc_theme.dart';
 
-/// Squircle text input with Deflat surface styling, soft elevation, and
+/// Squircle text input with Default surface styling, soft elevation, and
 /// optional leading/trailing widgets.
 class ScInput extends StatelessWidget {
   const ScInput({

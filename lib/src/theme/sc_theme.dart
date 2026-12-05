@@ -6,7 +6,7 @@ import 'sc_theme_data.dart';
 ///
 /// **Zero-config support**: You do not need to wrap your app in [ScTheme] to
 /// use Square Circle UI components. When no [ScTheme] ancestor is found,
-/// [ScTheme.of] automatically resolves Deflat Light or Deflat Dark based on
+/// [ScTheme.of] automatically resolves Default Light or Default Dark based on
 /// the surrounding Material [Theme] brightness or system brightness.
 class ScTheme extends InheritedTheme {
   const ScTheme({
@@ -21,7 +21,7 @@ class ScTheme extends InheritedTheme {
   static final ScThemeData _defaultDark = ScThemeData.dark();
 
   /// Resolves the nearest [ScThemeData], or automatically falls back to
-  /// Deflat Light / Deflat Dark with zero configuration.
+  /// Default Light / Default Dark with zero configuration.
   static ScThemeData of(BuildContext context) {
     final inherited = context.dependOnInheritedWidgetOfExactType<ScTheme>();
     if (inherited != null) return inherited.data;

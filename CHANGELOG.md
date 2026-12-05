@@ -5,7 +5,7 @@
 ## 0.1.0
 
 * Initial release of **Square Circle UI** (`squarecircle`).
-* **Deflat Light & Dark** zero-config theming (`ScTheme`, `ScThemeData`, `ScColors`, `ScTypography`).
+* **Default Light & Dark** zero-config theming (`ScTheme`, `ScThemeData`, `ScColors`, `ScTypography`).
 * Native continuous-corner squircle geometry (`ScGeometry` powered by `RoundedSuperellipseBorder`) and customizable soft elevation (`ScShadows`, `ScElevation`).
 * Auto-adaptive responsive engine (`ScBreakpoints`, `ScAdaptiveBuilder`, `ScAdaptiveLayout`, `ScAdaptiveMasonryGrid`, `ScPageContainer`, `ScPlatformView`).
 * **HugeIcons** (`^4.4.0`) integration with unified `ScIcon(name: ...)` and `ScIcon(icon: ...)` API + extensible `ScIconRegistry`.
