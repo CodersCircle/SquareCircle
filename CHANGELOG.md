@@ -1,3 +1,9 @@
+## 0.1.2
+
+* Added `bottomNavigationBar` support to `ScDashboard`.
+* Updated README with real Android UI screenshots (Default Light, Default Dark, Components) and official badges.
+* Standardized theme naming to Default Light and Default Dark.
+
 ## 0.1.1
 
 * Added BSD-3-Clause license and automated GitHub Actions publishing to pub.dev.

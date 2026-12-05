@@ -25,7 +25,7 @@ A modern, zero-config, auto-adaptive Flutter UI component and design system pack
 
 ```yaml
 dependencies:
-  squarecircle: ^0.1.1
+  squarecircle: ^0.1.2
 ```
 
 ```dart
