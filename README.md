@@ -1,5 +1,10 @@
 # Square Circle UI
 
+[![pub package](https://img.shields.io/pub/v/squarecircle.svg)](https://pub.dev/packages/squarecircle)
+[![pub points](https://img.shields.io/pub/points/squarecircle)](https://pub.dev/packages/squarecircle/score)
+[![License: BSD-3-Clause](https://img.shields.io/badge/License-BSD_3--Clause-blue.svg)](https://github.com/CodersCircle/SquareCircle/blob/main/LICENSE)
+[![Flutter](https://img.shields.io/badge/Platform-Flutter-02569B?logo=flutter)](https://flutter.dev)
+
 A modern, zero-config, auto-adaptive Flutter UI component and design system package built around **continuous-corner squircle geometry** (`RoundedSuperellipseBorder`), **Default Light & Dark** themes, **soft customizable shadows**, and **HugeIcons** with name-based lookup.
 
 ## Preview
