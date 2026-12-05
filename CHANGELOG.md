@@ -1,3 +1,7 @@
+## 0.1.1
+
+* Added BSD-3-Clause license and automated GitHub Actions publishing to pub.dev.
+
 ## 0.1.0
 
 * Initial release of **Square Circle UI** (`squarecircle`).
